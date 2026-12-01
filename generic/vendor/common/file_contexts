@@ -69,12 +69,6 @@
 /dev/0:0:0:49456                                u:object_r:vendor_bsg_device:s0
 /dev/0:0:0:49488                                u:object_r:vendor_bsg_device:s0
 /dev/0:0:0:[0-9]                                u:object_r:vendor_ufs_lun4_bsg_device:s0
-<<<<<<< HEAD
-=======
-/dev/0:0:0:49456                                u:object_r:vendor_bsg_device:s0
-/dev/0:0:0:49488                                u:object_r:vendor_bsg_device:s0
-/dev/0:0:0:[0-9]                                u:object_r:vendor_ufs_lun4_bsg_device:s0
->>>>>>> bbad0f82 (sm6225: vendor: Handle TEE luns)
 /dev/sensors                                    u:object_r:sensors_device:s0
 /dev/mnh_sm                                     u:object_r:vendor_easel_device:s0
 /dev/easelcomm-client                           u:object_r:vendor_easel_device:s0
@@ -163,7 +157,7 @@
 /vendor/bin/qti                 u:object_r:vendor_qti_exec:s0
 /vendor/bin/loc_launcher        u:object_r:vendor_location_exec:s0
 /vendor/bin/lowi-server         u:object_r:vendor_location_exec:s0
-/vendor/bin/xtra-daemon         u:object_r:vendor_location_exec:s0
+/vendor/bin/xtra-daemon         u:object_r:vendor_location_xtra_daemon_exec:s0
 /vendor/bin/pd-mapper           u:object_r:vendor_pd_mapper_exec:s0
 /vendor/bin/imsqmidaemon        u:object_r:vendor_ims_exec:s0
 /vendor/bin/imsdatadaemon       u:object_r:vendor_ims_exec:s0
@@ -540,3 +534,4 @@
 /(vendor|system/vendor)/bin/vendor_modprobe\.sh        u:object_r:vendor_modinstall-sh_exec:s0
 
 /vendor/bin/embmsslServer       u:object_r:vendor_hal_embmssl_qti_exec:s0
+/dev/dma_heap/qcom,secure-cdsp                                      u:object_r:vendor_dmabuf_secure_cdsp_heap_device:s0

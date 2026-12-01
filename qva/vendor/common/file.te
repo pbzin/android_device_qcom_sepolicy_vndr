@@ -62,6 +62,7 @@ type vendor_sysfs_sku, fs_type, sysfs_type;
 
 # qcc-trd data files
 type vendor_qcc_trd_data_file, file_type, data_file_type;
+type vendor_qesd_socket, file_type;
 
 type vendor_sysfs_npu, fs_type, sysfs_type;
 
@@ -148,3 +149,5 @@ type vendor_sysfs_slab_zshandle_storeuser, fs_type, sysfs_type;
 type vendor_sysfs_slab_zspage_storeuser, fs_type, sysfs_type;
 
 type vendor_sysfs_usb_node, fs_type, sysfs_type;
+type vendor_qccvendor_data_file, file_type, data_file_type;
+type vendor_qms_vndr_data_file, file_type, data_file_type;

@@ -31,6 +31,7 @@ type vendor_sysfs_boot_adsp, sysfs_type, fs_type;
 type vendor_sysfs_camera, sysfs_type, fs_type;
 type vendor_sysfs_cpu_boost, fs_type, sysfs_type;
 type vendor_sysfs_devfreq, fs_type, sysfs_type;
+type vendor_sysfs_devcd, fs_type, sysfs_type;
 type vendor_sysfs_easel, sysfs_type, fs_type;
 type vendor_sysfs_esoc, sysfs_type, fs_type;
 type vendor_sysfs_fingerprint, sysfs_type, fs_type;
@@ -53,6 +54,7 @@ type vendor_sysfs_sectouch, sysfs_type, fs_type;
 type vendor_sysfs_soc, sysfs_type, fs_type;
 type vendor_sysfs_public, sysfs_type, fs_type;
 type vendor_sysfs_scsi_host, fs_type, sysfs_type;
+type vendor_sysfs_sndcard, fs_type, sysfs_type;
 type vendor_sysfs_scsi_target, fs_type, sysfs_type;
 type vendor_sysfs_slpi, fs_type, sysfs_type;
 type vendor_sysfs_spmi_dev, sysfs_type, fs_type;
@@ -224,3 +226,4 @@ type vendor_sysfs_devicetree_soc, sysfs_type, fs_type;
 
 # for qfprom0 node access
 type vendor_sysfs_qfprom, fs_type, sysfs_type;
+type vendor_sysfs_microdump, fs_type, sysfs_type;

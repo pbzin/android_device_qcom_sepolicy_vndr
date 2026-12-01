@@ -143,3 +143,4 @@ ro.vendor.pasr.                              u:object_r:vendor_pasr_prop:s0
 
 #MWQEM
 persist.vendor.mwqem.                        u:object_r:vendor_mwqem_prop:s0
+persist.vendor.data.qms.                     u:object_r:vendor_qms_prop:s0

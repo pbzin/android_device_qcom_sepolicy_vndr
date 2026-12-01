@@ -121,7 +121,5 @@ userdebug_or_eng(`
   allow vendor_init proc_security:file rw_file_perms;
 ')
 
-set_prop(vendor_init, vendor_persist_dpm_prop)
-
 # allow vendor_init to use wait for qseecom
 allow vendor_init tee_device:chr_file getattr;

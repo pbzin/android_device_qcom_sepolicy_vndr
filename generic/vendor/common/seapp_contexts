@@ -47,3 +47,4 @@ user=_app seinfo=platform name=com.qti.ltebc domain=vendor_embmssl_app type=app_
 
 #Add new domain for connection security service app
 user=_app seinfo=platform name=com.qualcomm.qti.qms.service.connectionsecurity domain=vendor_cs_app type=app_data_file levelFrom=all
+user=_app seinfo=platform name=.qms domain=vendor_qms_app type=app_data_file levelFrom=all

@@ -25,5 +25,7 @@
 # OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE OF THIS SOFTWARE, EVEN
 # IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 
+type vendor_wfd_app, domain;
+
 dontaudit vendor_wfd_app vendor_hal_perf_hwservice:hwservice_manager find;
 dontaudit vendor_wfd_app gpuservice:binder call;
