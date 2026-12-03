@@ -1,1 +1,10 @@
 allow hal_graphics_allocator_default vendor_dmabuf_display_heap_device:chr_file r_file_perms;
+
+allow hal_graphics_allocator_default {
+    vendor_dmabuf_system_heap_device
+    vendor_dmabuf_system_uncached_heap_device
+}:chr_file r_file_perms;
+allowxperm hal_graphics_allocator_default {
+    vendor_dmabuf_system_heap_device
+    vendor_dmabuf_system_uncached_heap_device
+}:chr_file ioctl 0x4800;
