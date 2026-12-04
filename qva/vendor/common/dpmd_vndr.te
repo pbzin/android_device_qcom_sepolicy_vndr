@@ -1,0 +1,16 @@
+type vendor_dpmd_vndr, domain;
+type vendor_dpmd_vndr_exec, exec_type, vendor_file_type, file_type;
+type vendor_dpm_vndr_data_file, file_type, data_file_type;
+type vendor_hal_dpmapi_hwservice, hwservice_manager_type, protected_hwservice;
+
+init_daemon_domain(vendor_dpmd_vndr)
+net_domain(vendor_dpmd_vndr)
+use_netutils(vendor_dpmd_vndr)
+hwbinder_use(vendor_dpmd_vndr)
+
+allow vendor_dpmd_vndr vendor_hal_dpmqmi_hwservice:hwservice_manager find;
+binder_call(vendor_dpmd_vndr, vendor_hal_dpmQmiMgr)
+add_hwservice(vendor_dpmd_vndr, vendor_hal_dpmapi_hwservice)
+
+allow vendor_dpmd_vndr vendor_dpm_vndr_data_file:dir create_dir_perms;
+allow vendor_dpmd_vndr vendor_dpm_vndr_data_file:file create_file_perms;
